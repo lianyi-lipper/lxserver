@@ -1,5 +1,7 @@
 # LX Music Sync Server (Enhanced Edition)
 
+> 本分支增加了[网易云歌单定时下载任务](playlist-job/README.md)。每次运行检查一次，按歌曲 ID 去重，移出歌单时保留文件。无需启动 Web 服务。下文为上游项目说明。
+
 ![lxserver](https://socialify.git.ci/XCQ0607/lxserver/image?description=1&forks=0&issues=0&logo=https://raw.githubusercontent.com/XCQ0607/lxserver/refs/heads/main/public/icon.svg&owner=1&pulls=0&stargazers=0&theme=Auto)
 
 <div align="center">

@@ -1,0 +1,11 @@
+**
+!package.json
+!package-lock.json
+!tsconfig.json
+!src/
+!src/**
+!playlist-job/
+!playlist-job/cli.cjs
+!playlist-job/job.cjs
+!playlist-job/lx.cjs
+!playlist-job/job.test.cjs

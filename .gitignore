@@ -83,6 +83,7 @@ dist-electron/
 .stylelintrc.json
 /reference/
 /music/
+/playlist-private/
 
 /public/music/bin
 

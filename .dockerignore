@@ -1,5 +1,6 @@
 .git
 .gitignore
+playlist-private
 node_modules
 data
 logs

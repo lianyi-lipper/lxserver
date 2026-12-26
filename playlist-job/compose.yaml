@@ -1,0 +1,14 @@
+services:
+  job:
+    build:
+      context: ..
+      dockerfile: playlist-job/Dockerfile
+    user: "${JOB_UID:-1000}:${JOB_GID:-1000}"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    volumes:
+      - ../playlist-private/config:/job/config:ro
+      - ../playlist-private/state:/job/state
+      - ../playlist-private/music:/job/music
+    restart: "no"
